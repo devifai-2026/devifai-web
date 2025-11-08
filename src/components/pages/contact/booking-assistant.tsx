@@ -1,7 +1,7 @@
 'use client';
 
-import { generate } from '@genkit-ai/next/client';
-import { useRef, useState, type FormEvent } from 'react';
+import { streamFlow } from '@genkit-ai/next/client';
+import { useRef, useState, type FormEvent, useEffect } from 'react';
 import { Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -24,6 +24,15 @@ export function BookingAssistant() {
     setInput(e.target.value);
   };
 
+  useEffect(() => {
+    if (scrollAreaRef.current) {
+        scrollAreaRef.current.scrollTo({
+            top: scrollAreaRef.current.scrollHeight,
+            behavior: 'smooth'
+        });
+    }
+  }, [messages])
+
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!input) return;
@@ -35,15 +44,11 @@ export function BookingAssistant() {
     const newMessages = [...messages, userMessage];
 
     try {
-      const { stream, response } = await generate({
-        flow: 'bookingAssistantFlow',
-        input: {
-          history: newMessages.map(msg => ({
-            role: msg.role,
-            content: [{ text: msg.message }]
-          })),
-        },
-        stream: true,
+      const stream = streamFlow('bookingAssistantFlow', {
+        history: newMessages.map(msg => ({
+          role: msg.role,
+          content: [{ text: msg.message }]
+        })),
       });
 
       let modelResponse = '';
@@ -51,14 +56,16 @@ export function BookingAssistant() {
       setMessages((prev) => [...prev, modelMessage]);
 
       for await (const chunk of stream) {
-        modelResponse += chunk.output || '';
-        setMessages((prev) =>
-          prev.map((msg, i) =>
-            i === prev.length - 1
-              ? { ...msg, message: modelResponse }
-              : msg
-          )
-        );
+        if (chunk) {
+            modelResponse += chunk;
+            setMessages((prev) =>
+              prev.map((msg, i) =>
+                i === prev.length - 1
+                  ? { ...msg, message: modelResponse }
+                  : msg
+              )
+            );
+        }
       }
     } catch (error) {
       console.error('Error generating response:', error);
@@ -84,8 +91,8 @@ export function BookingAssistant() {
         </div>
       </CardHeader>
       <CardContent className="flex-1 flex flex-col gap-4 overflow-hidden">
-        <ScrollArea className="flex-1 pr-4" ref={scrollAreaRef}>
-          <div className="space-y-4">
+        <ScrollArea className="flex-1 pr-4" >
+          <div className="space-y-4" ref={scrollAreaRef}>
             {messages.map((msg, index) => (
               <div
                 key={index}
