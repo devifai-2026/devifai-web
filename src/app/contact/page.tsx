@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
-import DevifAIAssistant from "@/components/pages/contact/devifai-assistant";
 import { Mail, Phone } from "lucide-react";
+import { BookingAssistant } from "@/components/pages/contact/booking-assistant";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -16,13 +16,13 @@ export default function ContactPage() {
           <PageSectionSubtitle>🚀 Start Your Project with DevifAI</PageSectionSubtitle>
           <PageSectionTitle>Let’s Bring Your Vision to Life</PageSectionTitle>
           <PageSectionDescription>
-            Use our AI Assistant to tell us about your project, or contact us directly.
+            Tell us about your project idea and our experts will get back to you with a detailed proposal within 24 hours.
           </PageSectionDescription>
         </PageSectionHeader>
         
         <div className="container grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2">
-                <DevifAIAssistant />
+                <BookingAssistant />
             </div>
             <div className="space-y-6">
                 <h3 className="font-headline text-2xl font-bold">Our Contact Details</h3>
