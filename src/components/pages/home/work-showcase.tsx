@@ -10,15 +10,12 @@ import {
 import {
   Card,
   CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
 } from "@/components/ui/card";
 import { PROJECTS } from "@/lib/data.tsx";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 
 export function WorkShowcase() {
   const featuredProjects = PROJECTS.slice(0, 3);
@@ -42,29 +39,26 @@ export function WorkShowcase() {
               key={project.id}
               className="group flex transform flex-col overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl"
             >
-              <CardHeader className="p-0">
-                <div className="relative h-56 w-full">
-                  {image && (
-                    <Image
-                      src={image.imageUrl}
-                      alt={project.title}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={image.imageHint}
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+              <div className="relative h-56 w-full">
+                {image && (
+                  <Image
+                    src={image.imageUrl}
+                    alt={project.title}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={image.imageHint}
+                  />
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 flex flex-col justify-end">
+                   <Badge variant="secondary" className="mb-2 w-fit">{project.category}</Badge>
+                   <h3 className="font-headline text-xl font-bold text-white">{project.title}</h3>
                 </div>
-              </CardHeader>
+              </div>
               <CardContent className="flex flex-1 flex-col justify-between p-6">
                 <div>
-                  <p className="mb-1 text-sm font-medium text-primary">{project.category}</p>
-                  <CardTitle className="mb-2 font-headline text-xl">
-                    {project.title}
-                  </CardTitle>
-                  <CardDescription className="mb-4">
-                    {project.description}
-                  </CardDescription>
+                  <p className="mb-4 text-sm text-muted-foreground">
+                    {project.tagline}
+                  </p>
                 </div>
                 <div className="mt-auto">
                     <Link

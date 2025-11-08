@@ -24,14 +24,11 @@ export type Project = {
   id: string;
   title: string;
   category: string;
+  tagline: string;
   description: string;
   image: string;
+  features: string[];
   technologies: string[];
-  details: {
-    problem: string;
-    solution: string;
-    results: string[];
-  };
 };
 
 export type Testimonial = {

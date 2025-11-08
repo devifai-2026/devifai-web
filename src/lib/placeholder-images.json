@@ -1,28 +1,76 @@
 {
   "placeholderImages": [
     {
-      "id": "project-1",
-      "description": "Screenshot of the Beer Distribution Game interface",
-      "imageUrl": "https://images.unsplash.com/photo-1761593280919-766a4acbcfca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXNoYm9hcmQlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzYyNTA2MzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dashboard interface"
+      "id": "ride-booking-app",
+      "description": "A mobile app interface for a ride booking service",
+      "imageUrl": "https://images.unsplash.com/photo-1599052959828-a28184589b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaWRlJTIwYm9va2luZyUyMGFwcHxlbnwwfHx8fDE3NjM3NDI3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ride booking"
     },
     {
-      "id": "project-2",
-      "description": "Mobile screen of the Astrology Connect app",
-      "imageUrl": "https://images.unsplash.com/photo-1730818874937-888014e2fb15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcHAlMjBzY3JlZW58ZW58MHx8fHwxNzYyNTkzODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "app screen"
+      "id": "dating-app",
+      "description": "Screens from a modern dating application",
+      "imageUrl": "https://images.unsplash.com/photo-1599052959828-a28184589b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRpbmclMjBhcHB8ZW58MHx8fHwxNzYzNzQyODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dating app"
     },
     {
-      "id": "project-3",
-      "description": "E-commerce analytics dashboard showing graphs and charts",
+      "id": "astrology-app",
+      "description": "An astrology app showing horoscopes and star charts",
+      "imageUrl": "https://images.unsplash.com/photo-1590393282283-83213bbf49b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhc3Ryb2xvZ3klMjBhcHB8ZW58MHx8fHwxNzYzNzQyODMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "astrology app"
+    },
+    {
+      "id": "gym-management-app",
+      "description": "Dashboard of a gym management software",
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneW0lMjBtYW5hZ2VtZW50fGVufDB8fHx8MTc2Mzc0Mjg2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gym management"
+    },
+    {
+      "id": "travel-booking-website",
+      "description": "Homepage of a travel booking website with exotic destinations",
+      "imageUrl": "https://images.unsplash.com/photo-1488085061387-422e29b40080?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBib29raW5nfGVufDB8fHx8MTc2Mzc0Mjg4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel booking"
+    },
+    {
+      "id": "healthcare-consultation-app",
+      "description": "A doctor consulting a patient via a healthcare app",
+      "imageUrl": "https://images.unsplash.com/photo-1584515933487-779824d29309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGhjYXJlJTIwYXBwfGVufDB8fHx8MTc2Mzc0MjkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthcare app"
+    },
+    {
+      "id": "custom-business-software-erp",
+      "description": "An ERP system dashboard with charts and graphs",
       "imageUrl": "https://images.unsplash.com/photo-1644143153646-f36282dfb953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbmFseXRpY3MlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzYyNTUyNjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "analytics dashboard"
+      "imageHint": "ERP system"
     },
     {
-      "id": "project-4",
-      "description": "Interface for the AI Content Generator tool",
-      "imageUrl": "https://images.unsplash.com/photo-1508921340878-ba53e1f016ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2ViJTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzYyNTM5NTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "web application"
+      "id": "email-finder-verifier",
+      "description": "A SaaS platform for finding and verifying emails",
+      "imageUrl": "https://images.unsplash.com/photo-1556740758-90de374c12ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYWFzJTIwcGxhdGZvcm18ZW58MHx8fHwxNzYzNzQyOTc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "SaaS platform"
+    },
+    {
+      "id": "sos-emergency-app",
+      "description": "A mobile phone displaying an SOS emergency screen",
+      "imageUrl": "https://images.unsplash.com/photo-1614343165359-38b9480a5aa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3MlMjBlbWVyZ2VuY3l8ZW58MHx8fHwxNzYzNzQzMDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emergency app"
+    },
+    {
+      "id": "ecommerce-multi-vendor",
+      "description": "An online marketplace with multiple vendor products",
+      "imageUrl": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlY29tbWVyY2UlMjBtYXJrZXRwbGFjZXxlbnwwfHx8fDE3NjM3NDMwMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce marketplace"
+    },
+    {
+      "id": "freelance-marketplace",
+      "description": "A platform connecting freelancers with clients",
+      "imageUrl": "https://images.unsplash.com/photo-1521791136064-7986c2920216?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVlbGFuY2UlMjBtYXJrZXRwbGFjZXxlbnwwfHx8fDE3NjM3NDMwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "freelance marketplace"
+    },
+    {
+      "id": "meditation-wellness-app",
+      "description": "A person meditating while using a wellness app",
+      "imageUrl": "https://images.unsplash.com/photo-1506126613408-4e652a97b2e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwYXBwfGVufDB8fHx8MTc2Mzc0MzA3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meditation app"
     },
     {
       "id": "testimonial-1",
