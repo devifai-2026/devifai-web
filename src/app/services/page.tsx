@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
-import { SERVICES } from "@/lib/data";
+import { SERVICES } from "@/lib/data.tsx";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";

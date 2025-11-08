@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Github, Linkedin, Twitter } from "lucide-react";
-import { NAV_LINKS } from "@/lib/data";
+import { NAV_LINKS } from "@/lib/data.tsx";
 import { Button } from "@/components/ui/button";
 import { Logo } from "../shared/logo";
 

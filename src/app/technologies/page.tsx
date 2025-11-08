@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
-import { TECHNOLOGIES } from "@/lib/data";
+import { TECHNOLOGIES } from "@/lib/data.tsx";
 import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {

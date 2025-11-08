@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { PROJECTS, TESTIMONIALS } from "@/lib/data";
+import { PROJECTS, TESTIMONIALS } from "@/lib/data.tsx";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
 import { Card, CardContent } from "@/components/ui/card";

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { PageSection, PageSectionHeader, PageSectionSubtitle, PageSectionTitle, PageSectionDescription } from "@/components/shared/page-section";
-import { TEAM_MEMBERS, TIMELINE, VALUES } from "@/lib/data";
+import { TEAM_MEMBERS, TIMELINE, VALUES } from "@/lib/data.tsx";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check } from "lucide-react";

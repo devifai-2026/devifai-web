@@ -1,4 +1,4 @@
-import { WHY_CHOOSE_US_PILLARS } from "@/lib/data";
+import { WHY_CHOOSE_US_PILLARS } from "@/lib/data.tsx";
 import { PageSection, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
