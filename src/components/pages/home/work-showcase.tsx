@@ -11,19 +11,23 @@ import {
   Card,
   CardContent,
 } from "@/components/ui/card";
-import { PROJECTS } from "@/lib/data.tsx";
+import { PROJECTS } from "@/lib/data";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 export function WorkShowcase() {
-  const featuredProjects = PROJECTS.slice(0, 3);
+  const featuredProjects = [
+      PROJECTS.find(p => p.id === 'ride-booking-app'),
+      PROJECTS.find(p => p.id === 'astrology-app'),
+      PROJECTS.find(p => p.id === 'dating-app'),
+  ].filter(Boolean) as typeof PROJECTS;
 
   return (
     <PageSection>
       <PageSectionHeader>
-        <PageSectionSubtitle>Our Work</PageSectionSubtitle>
+        <PageSectionSubtitle>Our Projects</PageSectionSubtitle>
         <PageSectionTitle>Showcase of Excellence</PageSectionTitle>
         <PageSectionDescription>
           We take pride in our work. Here are some of the projects we've
@@ -49,7 +53,7 @@ export function WorkShowcase() {
                     data-ai-hint={image.imageHint}
                   />
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 flex flex-col justify-end">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-4 flex flex-col justify-end">
                    <Badge variant="secondary" className="mb-2 w-fit">{project.category}</Badge>
                    <h3 className="font-headline text-xl font-bold text-white">{project.title}</h3>
                 </div>

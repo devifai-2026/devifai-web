@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   const contactDetails = [
-    { icon: Mail, text: "devifai@gmail.com", href: "mailto:devifai@gmail.com" },
-    { icon: Phone, text: "+91 12345 67890", href: "tel:+911234567890" },
+    { icon: Mail, text: "2022devify@gmail.com", href: "mailto:2022devify@gmail.com" },
+    { icon: Phone, text: "+91 87774 68277", href: "tel:+918777468277" },
     { icon: MapPin, text: "Innovation Hub, Tech City", href: "#" },
   ];
 

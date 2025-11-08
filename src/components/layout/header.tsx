@@ -3,8 +3,8 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Rocket, X } from "lucide-react";
-import { NAV_LINKS } from "@/lib/data.tsx";
+import { Menu, X } from "lucide-react";
+import { NAV_LINKS } from "@/lib/data";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -29,7 +29,7 @@ export function Header() {
         "sticky top-0 z-50 w-full transition-all duration-300",
         isScrolled
           ? "border-b border-border/60 bg-background/80 backdrop-blur-lg"
-          : "bg-background/0"
+          : "bg-transparent"
       )}
     >
       <div className="container flex h-16 items-center justify-between">

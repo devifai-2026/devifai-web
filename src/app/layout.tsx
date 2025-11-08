@@ -7,10 +7,10 @@ import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: {
-    default: 'DevifAI | Innovating Tomorrow’s Technology, Today.',
+    default: 'DevifAI | Building Intelligent Digital Experiences for the Modern World.',
     template: '%s | DevifAI',
   },
-  description: 'Empowering Businesses with Intelligent Software Solutions. From mobile apps to full-scale web platforms — we build technology that transforms.',
+  description: 'From mobile apps to AI-driven platforms, DevifAI builds powerful, scalable, and user-focused digital products.',
   keywords: ['Software Development', 'AI Solutions', 'Web Development', 'Mobile App Development', 'Next.js', 'React'],
 };
 
@@ -20,14 +20,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="!scroll-smooth">
+    <html lang="en" className="!scroll-smooth dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
       </head>
-      <body className={cn('font-body bg-background antialiased')}>
+      <body className={cn('font-body bg-background text-foreground antialiased')}>
         <Header />
         <main>{children}</main>
         <Footer />

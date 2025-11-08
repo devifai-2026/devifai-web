@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 0 0% 96.1%;
+    --background: 0 0% 98%;
     --foreground: 20 14.3% 4.1%;
     --card: 0 0% 100%;
     --card-foreground: 20 14.3% 4.1%;
     --popover: 0 0% 100%;
     --popover-foreground: 20 14.3% 4.1%;
-    --primary: 262 52% 50%;
+    --primary: 210 79% 27%; /* Deep Blue */
     --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 98%;
-    --secondary-foreground: 20 14.3% 4.1%;
+    --secondary: 243 100% 70%; /* Electric Purple */
+    --secondary-foreground: 0 0% 98%;
     --muted: 0 0% 94%;
     --muted-foreground: 25 5.3% 44.7%;
-    --accent: 187 100% 42%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 180 100% 50%; /* Cyan Glow */
+    --accent-foreground: 210 40% 9.8%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 89.8%;
     --input: 0 0% 89.8%;
-    --ring: 262 52% 50%;
+    --ring: 243 100% 70%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
@@ -32,25 +32,25 @@
   }
 
   .dark {
-    --background: 20 14.3% 4.1%;
+    --background: 202 45% 9%; /* Darker blue-ish background */
     --foreground: 0 0% 98%;
-    --card: 20 14.3% 4.1%;
+    --card: 202 40% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 20 14.3% 4.1%;
+    --popover: 202 40% 12%;
     --popover-foreground: 0 0% 98%;
-    --primary: 262 52% 50%;
+    --primary: 210 79% 37%; /* Slightly lighter Deep Blue */
     --primary-foreground: 0 0% 98%;
-    --secondary: 20 5.1% 10%;
+    --secondary: 243 100% 70%; /* Electric Purple */
     --secondary-foreground: 0 0% 98%;
-    --muted: 20 5.1% 10%;
+    --muted: 202 30% 15%;
     --muted-foreground: 0 0% 62.8%;
-    --accent: 187 100% 42%;
-    --accent-foreground: 20 14.3% 4.1%;
+    --accent: 180 100% 50%; /* Cyan Glow */
+    --accent-foreground: 210 40% 9.8%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 20 5.1% 10%;
-    --input: 20 5.1% 10%;
-    --ring: 262 52% 50%;
+    --border: 202 30% 15%;
+    --input: 202 30% 15%;
+    --ring: 243 100% 70%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
@@ -65,5 +65,10 @@
   }
   body {
     @apply bg-background text-foreground;
+    background: linear-gradient(to bottom right, hsl(var(--background)), hsl(220, 40%, 15%));
+  }
+
+  .dark body {
+    background: linear-gradient(to bottom right, hsl(var(--background)), hsl(240, 30%, 10%));
   }
 }

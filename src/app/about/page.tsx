@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { PageSection, PageSectionHeader, PageSectionSubtitle, PageSectionTitle, PageSectionDescription } from "@/components/shared/page-section";
-import { TEAM_MEMBERS, TIMELINE, VALUES } from "@/lib/data.tsx";
+import { TEAM_MEMBERS, TIMELINE, VALUES } from "@/lib/data";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check } from "lucide-react";
@@ -28,8 +28,8 @@ function IntroSection() {
   const stats = [
     { value: 50, label: "Projects Completed" },
     { value: 30, label: "Happy Clients" },
-    { value: 15, label: "Team Members" },
-    { value: 5, label: "Years of Experience" },
+    { value: 20, label: "Team Members" },
+    { value: 3, label: "Years of Experience" },
   ];
 
   return (
@@ -59,7 +59,7 @@ function IntroSection() {
           )}
         </div>
       </div>
-      <div className="mt-16 grid grid-cols-2 gap-8 rounded-xl bg-secondary p-8 lg:grid-cols-4">
+      <div className="mt-16 grid grid-cols-2 gap-8 rounded-xl bg-secondary/20 p-8 lg:grid-cols-4">
         {stats.map((stat) => (
           <div key={stat.label} className="text-center">
             <p className="font-headline text-4xl font-bold text-primary md:text-5xl">
@@ -75,7 +75,7 @@ function IntroSection() {
 
 function TimelineSection() {
   return (
-    <PageSection className="bg-secondary">
+    <PageSection className="bg-card/50">
       <PageSectionHeader>
         <PageSectionSubtitle>Our Journey</PageSectionSubtitle>
         <PageSectionTitle>A Story of Growth and Innovation</PageSectionTitle>
@@ -115,7 +115,7 @@ function TeamSection() {
                     const image = PlaceHolderImages.find(p => p.id === member.image);
                     return (
                         <Card key={member.name} className="overflow-hidden text-center transition-shadow hover:shadow-lg">
-                            <div className="relative h-64 bg-secondary">
+                            <div className="relative h-64 bg-secondary/20">
                                 {image && (
                                     <Image 
                                       src={image.imageUrl}
@@ -140,7 +140,7 @@ function TeamSection() {
 
 function ValuesSection() {
     return (
-        <PageSection className="bg-secondary">
+        <PageSection className="bg-card/50">
             <PageSectionHeader>
                 <PageSectionSubtitle>Our Core Values</PageSectionSubtitle>
                 <PageSectionTitle>The Principles That Guide Us</PageSectionTitle>

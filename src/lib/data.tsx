@@ -12,6 +12,9 @@ import {
   ThumbsUp,
   Timer,
   Users,
+  Award,
+  Clock,
+  HeartHandshake
 } from "lucide-react";
 import {
   AwsIcon,
@@ -54,35 +57,42 @@ export const SERVICES: Service[] = [
   {
     icon: Code2,
     title: "Web Development",
-    description: "Responsive, SEO-friendly, and scalable web solutions using MERN/Next.js.",
+    description: "Modern, fast, and scalable websites built with MERN & Next.js.",
     longDescription: "We build high-performance, scalable, and secure web applications tailored to your business needs. Using modern frameworks like Next.js and the MERN stack, we ensure your web presence is robust, fast, and ready for future growth. From e-commerce platforms to complex dashboards, we deliver excellence.",
     link: "/services#web",
   },
   {
     icon: Smartphone,
     title: "Mobile App Development",
-    description: "Smooth UI & API integrations for Android & iOS with Flutter/React Native.",
+    description: "Cross-platform apps with React Native & Flutter for performance and design.",
     longDescription: "We specialize in creating cross-platform mobile applications for both Android and iOS using Flutter and React Native. Our focus is on delivering a seamless user experience, smooth performance, and robust functionality, complete with complex API integrations and beautiful, intuitive interfaces.",
     link: "/services#mobile",
   },
   {
     icon: Bot,
-    title: "AI & Automation",
-    description: "Integrate AI chatbots, recommendation systems, and automation workflows.",
+    title: "AI & Automation Solutions",
+    description: "Integrate intelligent AI tools and process automation to scale faster.",
     longDescription: "Leverage the power of Artificial Intelligence to automate processes, gain insights, and enhance user engagement. We develop and integrate AI-powered solutions like intelligent chatbots, personalized recommendation engines, and automated business workflows to give you a competitive edge.",
     link: "/services#ai",
   },
   {
+    icon: Layers,
+    title: "Custom Software Solutions",
+    description: "Tailored enterprise-grade systems that fit your unique workflow.",
+    longDescription: "When off-the-shelf solutions don't fit, we build custom software from the ground up. Our enterprise-grade systems are designed to integrate seamlessly with your existing workflow, solving unique challenges and providing a foundation for scalable growth.",
+    link: "/services#custom-software",
+  },
+  {
     icon: PenTool,
     title: "UI/UX Design",
-    description: "Figma-based designs, user research, and interactive prototyping.",
+    description: "Clean, modern, and conversion-optimized designs with Figma precision.",
     longDescription: "Great products start with great design. Our UI/UX design process is centered around your users. Through in-depth research, wireframing, and interactive prototyping in Figma, we create intuitive, engaging, and visually stunning interfaces that are a joy to use and drive user satisfaction.",
     link: "/services#ui-ux",
   },
   {
     icon: Megaphone,
     title: "Digital Marketing & SEO",
-    description: "Branding, SEO optimization, and strategic ads management.",
+    description: "Grow your business visibility and reach the right audience organically.",
     longDescription: "Amplify your online presence with our digital marketing and SEO services. We help you build a strong brand identity, climb search engine rankings, and reach your target audience through strategic content marketing and paid advertising campaigns. Let's grow your business together.",
     link: "/services#seo",
   },
@@ -113,29 +123,34 @@ export const VALUES: Value[] = [
 
 export const WHY_CHOOSE_US_PILLARS: Value[] = [
   {
-    icon: Rocket,
-    title: "Innovative Minds",
-    description: "We are a team of forward-thinkers passionate about technology.",
+    icon: Award,
+    title: "100% Transparency",
+    description: "Clear communication & regular progress updates.",
   },
   {
-    icon: Timer,
+    icon: Layers,
+    title: "End-to-End Development",
+    description: "From idea to deployment, all in one place.",
+  },
+  {
+    icon: Users,
+    title: "Experienced Team",
+    description: "Skilled engineers & creative designers.",
+  },
+  {
+    icon: Clock,
     title: "On-Time Delivery",
-    description: "We respect your time and deadlines, ensuring timely project completion.",
+    description: "We value deadlines and commitments.",
   },
   {
-    icon: ThumbsUp,
-    title: "Client Satisfaction",
-    description: "Your success is our ultimate goal. We're not happy until you are.",
+    icon: HeartHandshake,
+    title: "24/7 Support",
+    description: "Dedicated post-launch assistance.",
   },
   {
     icon: Cpu,
     title: "Cutting-Edge Tech",
     description: "We leverage the latest and greatest technologies for robust solutions.",
-  },
-  {
-    icon: Layers,
-    title: "End-to-End Support",
-    description: "From idea to launch and beyond, we're with you every step of the way.",
   },
 ];
 
@@ -265,22 +280,22 @@ export const PROJECTS: Project[] = [
 
 export const TESTIMONIALS: Testimonial[] = [
   {
+    name: "Milan Hussain",
+    title: "CEO of The Gifting Shop",
+    image: "testimonial-1",
+    quote: "DevifAI exceeded our expectations. The app they built for us was flawless and delivered before deadline.",
+  },
+  {
+    name: "Mithun Pratihar",
+    title: "Entrepreneur",
+    image: "testimonial-2",
+    quote: "Their team handled our astrology platform with precision and creativity. Highly recommended.",
+  },
+   {
     name: "Sarah Johnson",
     title: "CEO, Innovate Inc.",
-    image: "testimonial-1",
-    quote: "DevifAI transformed our vision into a reality. Their team's technical expertise and commitment to quality are second to none. They delivered on time and exceeded our expectations at every turn.",
-  },
-  {
-    name: "Michael Chen",
-    title: "Founder, AstroConnect",
-    image: "testimonial-2",
-    quote: "Working with DevifAI was a game-changer for our startup. They're not just developers; they're true partners who invested in our success. The mobile app they built is the core of our business.",
-  },
-  {
-    name: "David Lee",
-    title: "Marketing Director, Shoplytics",
     image: "testimonial-3",
-    quote: "The analytics dashboard DevifAI created is simply brilliant. It's intuitive, powerful, and has provided us with insights that have directly impacted our bottom line. Highly recommended!",
+    quote: "DevifAI transformed our vision into a reality. Their team's technical expertise and commitment to quality are second to none. They delivered on time and exceeded our expectations at every turn.",
   },
 ];
 
@@ -321,7 +336,7 @@ export const TIMELINE: TimelineEvent[] = [
   {
     year: "2024",
     milestone: "Team Expansion",
-    description: "Our team grew to 15+ talented developers, designers, and innovators, enhancing our capabilities.",
+    description: "Our team grew to 20+ talented developers, designers, and innovators, enhancing our capabilities.",
   },
   {
     year: "2025",
@@ -357,7 +372,7 @@ export const TECHNOLOGIES: { category: string; items: Technology[] }[] = [
     ],
   },
   {
-    category: "Other Tools & Platforms",
+    category: "DevOps / Tools",
     items: [
       { name: "Firebase", icon: <FirebaseIcon /> },
       { name: "AWS", icon: <AwsIcon /> },
@@ -370,24 +385,24 @@ export const TECHNOLOGIES: { category: string; items: Technology[] }[] = [
 
 export const BLOG_ARTICLES: BlogArticle[] = [
   {
-    slug: "how-ai-is-transforming-software-development",
-    title: "How AI is Transforming Software Development",
+    slug: "how-ai-is-reshaping-software-development",
+    title: "How AI is Reshaping Software Development in 2025",
     date: "October 26, 2024",
     description: "Explore the ways artificial intelligence is revolutionizing the software development lifecycle, from code generation to automated testing.",
     image: "blog-1",
     author: "Alex Thompson",
   },
   {
-    slug: "top-5-benefits-of-custom-mobile-apps",
-    title: "Top 5 Benefits of Custom Mobile Apps for Your Business",
+    slug: "top-5-mern-stack-practices",
+    title: "Top 5 MERN Stack Practices for Fast Web Apps",
     date: "October 22, 2024",
     description: "Discover why a bespoke mobile application can be a game-changer for customer engagement, efficiency, and revenue.",
     image: "blog-2",
     author: "Jessica Rodriguez",
   },
   {
-    slug: "mern-stack-vs-mean-stack",
-    title: "MERN Stack vs. MEAN Stack: Which to Choose in 2025?",
+    slug: "mobile-app-development-trends-for-startups",
+    title: "Mobile App Development Trends for Startups",
     date: "October 18, 2024",
     description: "A deep dive into two of the most popular JavaScript stacks. We compare their components, performance, and use cases to help you decide.",
     image: "blog-3",

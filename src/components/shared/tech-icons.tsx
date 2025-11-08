@@ -121,3 +121,19 @@ export const StripeIcon = () => (
         </svg>
     </IconWrapper>
 );
+
+export const AgoraIcon = () => (
+    <IconWrapper>
+        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="w-full h-full fill-current text-blue-500 group-hover:text-blue-400">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 21.6c-5.302 0-9.6-4.298-9.6-9.6S6.698 2.4 12 2.4s9.6 4.298 9.6 9.6-4.298 9.6-9.6 9.6zM8.4 8.4h7.2v2.4H8.4V8.4zm0 4.8h7.2v2.4H8.4v-2.4z"/>
+        </svg>
+    </IconWrapper>
+);
+
+export const PhonePeIcon = () => (
+    <IconWrapper>
+         <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="w-full h-full fill-current text-purple-600 group-hover:text-purple-500">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm4.5 15.3h-2.1v-1.8h2.1c.66 0 1.2-.54 1.2-1.2v-3c0-.66-.54-1.2-1.2-1.2h-4.2c-.66 0-1.2.54-1.2 1.2v6.6c0 .66.54 1.2 1.2 1.2h4.2c.66 0 1.2-.54 1.2-1.2v-1.8h-2.1v1.8zm-6.6-4.5h-2.1v-1.8h2.1c.66 0 1.2-.54 1.2-1.2V6.6c0-.66-.54-1.2-1.2-1.2H7.8c-.66 0-1.2.54-1.2 1.2v6.6c0 .66.54 1.2 1.2 1.2h2.1v-4.8z"/>
+        </svg>
+    </IconWrapper>
+);

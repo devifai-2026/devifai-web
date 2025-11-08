@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Github, Linkedin, Twitter } from "lucide-react";
-import { NAV_LINKS } from "@/lib/data.tsx";
+import { NAV_LINKS } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import { Logo } from "../shared/logo";
 
@@ -12,13 +12,16 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-secondary text-secondary-foreground">
+    <footer className="bg-card/50 text-secondary-foreground">
       <div className="container py-12">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="space-y-4 md:col-span-1">
             <Logo />
             <p className="text-sm text-muted-foreground">
-              Innovating Tomorrow’s Technology, Today.
+              Building Intelligent Digital Experiences for the Modern World.
+            </p>
+             <p className="text-xs text-muted-foreground">
+              CIN: U62099WB2025PTC275638
             </p>
           </div>
           <div className="grid grid-cols-2 gap-8 md:col-span-3 md:grid-cols-3">
@@ -45,13 +48,13 @@ export function Footer() {
               </h3>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
                 <li>
-                  <a href="mailto:devifai@gmail.com" className="hover:text-primary">
-                    devifai@gmail.com
+                  <a href="mailto:2022devify@gmail.com" className="hover:text-primary">
+                    2022devify@gmail.com
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+911234567890" className="hover:text-primary">
-                    +91 12345 67890
+                  <a href="tel:+918777468277" className="hover:text-primary">
+                    +91 87774 68277
                   </a>
                 </li>
               </ul>
@@ -79,7 +82,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} DevifAI. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} DEVIFAI SOFTWARE DEVELOPMENT PVT LTD. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
