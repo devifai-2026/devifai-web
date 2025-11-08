@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
 import ContactForm from "@/components/pages/contact/contact-form";
-import AiContactHelper from "@/components/pages/contact/ai-contact-helper";
-import { Mail, MapPin, Phone } from "lucide-react";
-import { Separator } from "@/components/ui/separator";
+import { CheckCircle, Mail, MapPin, Phone } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -21,39 +19,50 @@ export default function ContactPage() {
     <>
       <PageSection>
         <PageSectionHeader>
-          <PageSectionSubtitle>Contact Us</PageSectionSubtitle>
-          <PageSectionTitle>Let's Build Together</PageSectionTitle>
+          <PageSectionSubtitle>🚀 Start Your Project with DevifAI</PageSectionSubtitle>
+          <PageSectionTitle>Let’s Bring Your Vision to Life</PageSectionTitle>
           <PageSectionDescription>
-            Have a project in mind or just want to say hello? We'd love to hear from you.
+            Tell us about your project idea and our experts will get back to you with a detailed proposal within 24 hours.
           </PageSectionDescription>
         </PageSectionHeader>
-
-        <div className="mx-auto mt-12 grid max-w-lg grid-cols-1 gap-8 text-center md:max-w-4xl md:grid-cols-3">
-          {contactDetails.map((detail) => (
-            <div key={detail.text} className="flex flex-col items-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
-                <detail.icon className="h-6 w-6" />
-              </div>
-              <a href={detail.href} className="mt-4 font-semibold text-foreground hover:text-primary transition-colors">
-                {detail.text}
-              </a>
+        
+        <div className="container grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <div className="lg:col-span-2">
+                <ContactForm />
             </div>
-          ))}
+            <div className="space-y-6">
+                <h3 className="font-headline text-2xl font-bold">What to expect</h3>
+                <p className="text-muted-foreground">From startups to enterprises, we help brands turn ideas into high-performance digital products.</p>
+                <ul className="space-y-4 text-muted-foreground">
+                    <li className="flex items-start gap-3">
+                        <CheckCircle className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
+                        <span><span className="font-semibold text-foreground">100% Confidential Discussion:</span> Your ideas are safe with us. We respect your privacy and intellectual property.</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                        <CheckCircle className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
+                        <span><span className="font-semibold text-foreground">Get a Quote Within 24 Hours:</span> Our team will analyze your requirements and provide a detailed proposal quickly.</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                        <CheckCircle className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
+                         <span><span className="font-semibold text-foreground">No Hidden Charges:</span> We believe in complete transparency. Our quotes are straightforward with no surprise fees.</span>
+                    </li>
+                </ul>
+                 <div className="mt-8 space-y-4 rounded-lg border bg-card p-6">
+                    <h4 className="font-headline text-lg font-semibold">Prefer a direct chat?</h4>
+                    <div className="space-y-2">
+                        <a href="mailto:2022devify@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                            <Mail className="h-4 w-4" />
+                            2022devify@gmail.com
+                        </a>
+                         <a href="tel:+918777468277" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                            <Phone className="h-4 w-4" />
+                           +91 87774 68277
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
       </PageSection>
-      
-      <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 pb-24">
-        <div className="space-y-4">
-            <h3 className="font-headline text-2xl font-bold">Send a Message</h3>
-            <p className="text-muted-foreground">Use the form below to send us a message directly. We'll get back to you as soon as possible.</p>
-            <ContactForm />
-        </div>
-        <div className="space-y-4">
-            <h3 className="font-headline text-2xl font-bold">AI-Driven Contact Helper</h3>
-            <p className="text-muted-foreground">Not sure where to start? Describe your needs, and our AI assistant will guide you to the right place.</p>
-            <AiContactHelper />
-        </div>
-      </div>
     </>
   );
 }

@@ -29,9 +29,14 @@ import { Loader2 } from "lucide-react";
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
   email: z.string().email("Please enter a valid email address."),
-  phone: z.string().optional(),
-  projectType: z.string().min(1, "Please select a project type."),
-  message: z.string().min(10, "Message must be at least 10 characters."),
+  phone: z.string().min(10, "Please enter a valid phone number."),
+  company: z.string().optional(),
+  projectCategory: z.string().min(1, "Please select a project category."),
+  platform: z.string().optional(),
+  budget: z.string().min(1, "Please select a budget range."),
+  timeline: z.string().min(1, "Please select a project timeline."),
+  description: z.string().min(20, "Please describe your project in at least 20 characters."),
+  referralSource: z.string().optional(),
 });
 
 export default function ContactForm() {
@@ -44,8 +49,13 @@ export default function ContactForm() {
       name: "",
       email: "",
       phone: "",
-      projectType: "",
-      message: "",
+      company: "",
+      projectCategory: "",
+      platform: "",
+      budget: "",
+      timeline: "",
+      description: "",
+      referralSource: "",
     },
   });
 
@@ -54,18 +64,18 @@ export default function ContactForm() {
     console.log(values);
     // Simulate API call
     setTimeout(() => {
-        setIsSubmitting(false);
-        toast({
-            title: "Message Sent!",
-            description: "Thanks for reaching out. We'll get back to you shortly.",
-        });
-        form.reset();
+      setIsSubmitting(false);
+      toast({
+        title: "✅ Thank you! Your request has been sent.",
+        description: "Our team will reach out shortly to discuss your project.",
+      });
+      form.reset();
     }, 2000);
   }
 
   return (
-    <Card>
-      <CardContent className="p-6">
+    <Card className="shadow-lg border-primary/20">
+      <CardContent className="p-6 md:p-8">
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -74,7 +84,7 @@ export default function ContactForm() {
                 name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Name</FormLabel>
+                    <FormLabel>Full Name*</FormLabel>
                     <FormControl>
                       <Input placeholder="John Doe" {...field} />
                     </FormControl>
@@ -87,7 +97,7 @@ export default function ContactForm() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Email</FormLabel>
+                    <FormLabel>Email Address*</FormLabel>
                     <FormControl>
                       <Input placeholder="john.doe@example.com" {...field} />
                     </FormControl>
@@ -97,53 +107,141 @@ export default function ContactForm() {
               />
             </div>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <FormField
-              control={form.control}
-              name="phone"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>Phone (Optional)</FormLabel>
-                  <FormControl>
-                    <Input placeholder="+1 (555) 123-4567" {...field} />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-            <FormField
-              control={form.control}
-              name="projectType"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>Project Type</FormLabel>
-                  <Select onValueChange={field.onChange} defaultValue={field.value}>
+              <FormField
+                control={form.control}
+                name="phone"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Phone Number*</FormLabel>
                     <FormControl>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select a project type" />
-                      </SelectTrigger>
+                      <Input placeholder="+91 9876543210" {...field} />
                     </FormControl>
-                    <SelectContent>
-                      <SelectItem value="web-development">Web Development</SelectItem>
-                      <SelectItem value="mobile-app">Mobile App</SelectItem>
-                      <SelectItem value="ai-solution">AI Solution</SelectItem>
-                      <SelectItem value="ui-ux-design">UI/UX Design</SelectItem>
-                      <SelectItem value="other">Other</SelectItem>
-                    </SelectContent>
-                  </Select>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <FormField
+                control={form.control}
+                name="company"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Company / Brand Name</FormLabel>
+                    <FormControl>
+                      <Input placeholder="XYZ Pvt. Ltd." {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                <FormField
+                control={form.control}
+                name="projectCategory"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Project Category*</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <FormControl>
+                        <SelectTrigger>
+                            <SelectValue placeholder="Select a category" />
+                        </SelectTrigger>
+                        </FormControl>
+                        <SelectContent>
+                            <SelectItem value="web-development">Website Development</SelectItem>
+                            <SelectItem value="mobile-app">Mobile App Development</SelectItem>
+                            <SelectItem value="ai-solution">AI / Automation Solution</SelectItem>
+                            <SelectItem value="custom-software">Custom Software</SelectItem>
+                            <SelectItem value="ecommerce-platform">E-Commerce Platform</SelectItem>
+                            <SelectItem value="erp-system">ERP System</SelectItem>
+                            <SelectItem value="seo-marketing">SEO / Marketing</SelectItem>
+                            <SelectItem value="other">Other</SelectItem>
+                        </SelectContent>
+                    </Select>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+                <FormField
+                control={form.control}
+                name="platform"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Preferred Platform</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <FormControl>
+                        <SelectTrigger>
+                            <SelectValue placeholder="Web, Mobile, etc." />
+                        </SelectTrigger>
+                        </FormControl>
+                        <SelectContent>
+                            <SelectItem value="web">Web</SelectItem>
+                            <SelectItem value="mobile">Mobile (Android/iOS)</SelectItem>
+                            <SelectItem value="both">Both</SelectItem>
+                        </SelectContent>
+                    </Select>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+            </div>
+             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                <FormField
+                control={form.control}
+                name="budget"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Project Budget Range*</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <FormControl>
+                        <SelectTrigger>
+                            <SelectValue placeholder="Select your budget" />
+                        </SelectTrigger>
+                        </FormControl>
+                        <SelectContent>
+                            <SelectItem value="<25k">Below ₹25K</SelectItem>
+                            <SelectItem value="25k-50k">₹25K – ₹50K</SelectItem>
+                            <SelectItem value="50k-1l">₹50K – ₹1L</SelectItem>
+                            <SelectItem value=">1l">Above ₹1L</SelectItem>
+                        </SelectContent>
+                    </Select>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+                <FormField
+                control={form.control}
+                name="timeline"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Project Timeline*</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <FormControl>
+                        <SelectTrigger>
+                            <SelectValue placeholder="Select a timeline" />
+                        </SelectTrigger>
+                        </FormControl>
+                        <SelectContent>
+                            <SelectItem value="1-2w">1–2 Weeks</SelectItem>
+                            <SelectItem value="2-4w">2–4 Weeks</SelectItem>
+                            <SelectItem value="1-2m">1–2 Months</SelectItem>
+                            <SelectItem value="flexible">Flexible</SelectItem>
+                        </SelectContent>
+                    </Select>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
             </div>
             <FormField
               control={form.control}
-              name="message"
+              name="description"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Message</FormLabel>
+                  <FormLabel>Project Description / Requirements*</FormLabel>
                   <FormControl>
                     <Textarea
-                      placeholder="Tell us about your project..."
+                      placeholder="Describe your project idea or goal here..."
                       className="min-h-[120px]"
                       {...field}
                     />
@@ -152,9 +250,32 @@ export default function ContactForm() {
                 </FormItem>
               )}
             />
-            <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-              Send Message
+            <FormField
+              control={form.control}
+              name="referralSource"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>How Did You Hear About Us?</FormLabel>
+                   <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <FormControl>
+                        <SelectTrigger>
+                            <SelectValue placeholder="Select an option" />
+                        </SelectTrigger>
+                        </FormControl>
+                        <SelectContent>
+                            <SelectItem value="google">Google Search</SelectItem>
+                            <SelectItem value="referral">Referral</SelectItem>
+                            <SelectItem value="social-media">Social Media</SelectItem>
+                            <SelectItem value="other">Other</SelectItem>
+                        </SelectContent>
+                    </Select>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+            <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+              {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+              {isSubmitting ? 'Sending...' : 'Get Free Quote'}
             </Button>
           </form>
         </Form>
