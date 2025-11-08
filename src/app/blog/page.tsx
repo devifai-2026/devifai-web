@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { PageSection, PageSectionDescription, PageSectionHeader, PageSectionSubtitle, PageSectionTitle } from "@/components/shared/page-section";
-import { BLOG_ARTICLES } from "@/lib/data";
+import { BLOG_ARTICLES } from "@/lib/data.tsx";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Calendar, User } from "lucide-react";
@@ -31,7 +31,7 @@ export default function BlogPage() {
             return (
               <Card key={article.slug} className="group flex flex-col overflow-hidden">
                 <CardHeader className="p-0">
-                  <Link href="#" className="block overflow-hidden">
+                  <Link href={`/blog/${article.slug}`} className="block overflow-hidden">
                     <div className="relative h-56 w-full">
                       {image && (
                         <Image
@@ -47,7 +47,7 @@ export default function BlogPage() {
                 </CardHeader>
                 <CardContent className="flex-1 p-6">
                   <CardTitle className="font-headline text-xl">
-                    <Link href="#" className="hover:text-primary transition-colors">{article.title}</Link>
+                    <Link href={`/blog/${article.slug}`} className="hover:text-primary transition-colors">{article.title}</Link>
                   </CardTitle>
                   <CardDescription className="mt-2 line-clamp-3">{article.description}</CardDescription>
                 </CardContent>
@@ -62,7 +62,7 @@ export default function BlogPage() {
                       <span>{article.date}</span>
                     </div>
                   </div>
-                   <Link href="#" className="font-semibold text-primary">Read More <ArrowRight className="inline-block h-4 w-4" /></Link>
+                   <Link href={`/blog/${article.slug}`} className="font-semibold text-primary">Read More <ArrowRight className="inline-block h-4 w-4" /></Link>
                 </CardFooter>
               </Card>
             );

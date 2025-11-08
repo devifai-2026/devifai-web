@@ -14,7 +14,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { BLOG_ARTICLES } from "@/lib/data";
+import { BLOG_ARTICLES } from "@/lib/data.tsx";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar, User } from "lucide-react";
@@ -38,7 +38,7 @@ export function BlogPreview() {
           return (
              <Card key={article.slug} className="group flex flex-col overflow-hidden">
                 <CardHeader className="p-0">
-                  <Link href="#" className="block overflow-hidden">
+                  <Link href={`/blog/${article.slug}`} className="block overflow-hidden">
                     <div className="relative h-56 w-full">
                       {image && (
                         <Image
@@ -54,7 +54,7 @@ export function BlogPreview() {
                 </CardHeader>
                 <CardContent className="flex-1 p-6">
                   <CardTitle className="font-headline text-xl">
-                    <Link href="#" className="hover:text-primary transition-colors">{article.title}</Link>
+                    <Link href={`/blog/${article.slug}`} className="hover:text-primary transition-colors">{article.title}</Link>
                   </CardTitle>
                 </CardContent>
                 <CardFooter className="flex flex-col items-start gap-4 p-6 pt-0">
