@@ -3,19 +3,19 @@
     {
       "id": "ride-booking-app",
       "description": "A mobile app interface for a ride booking service",
-      "imageUrl": "https://images.unsplash.com/photo-1599052959828-a28184589b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaWRlJTIwYm9va2luZyUyMGFwcHxlbnwwfHx8fDE3NjM3NDI3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/GvwQL3Jy/How-to-Create-a-Ride-Hailing-App-like-Uber.webp",
       "imageHint": "ride booking"
     },
     {
       "id": "dating-app",
       "description": "Screens from a modern dating application",
-      "imageUrl": "https://images.unsplash.com/photo-1599052959828-a28184589b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRpbmclMjBhcHB8ZW58MHx8fHwxNzYzNzQyODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/nqZ0Qqj6/fa89a385bca495ae8766cb21aa15842e.webp",
       "imageHint": "dating app"
     },
     {
       "id": "astrology-app",
       "description": "An astrology app showing horoscopes and star charts",
-      "imageUrl": "https://images.unsplash.com/photo-1590393282283-83213bbf49b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhc3Ryb2xvZ3klMjBhcHB8ZW58MHx8fHwxNzYzNzQyODMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/cSKyQ1vs/Develop-the-Best-Astrology-Horoscope-Mobile-App.jpg",
       "imageHint": "astrology app"
     },
     {
@@ -51,13 +51,13 @@
     {
       "id": "sos-emergency-app",
       "description": "A mobile phone displaying an SOS emergency screen",
-      "imageUrl": "https://images.unsplash.com/photo-1614343165359-38b9480a5aa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3MlMjBlbWVyZ2VuY3l8ZW58MHx8fHwxNzYzNzQzMDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/cS2PcScj/emergency-sos-1724313412.jpg",
       "imageHint": "emergency app"
     },
     {
       "id": "ecommerce-multi-vendor",
       "description": "An online marketplace with multiple vendor products",
-      "imageUrl": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlY29tbWVyY2UlMjBtYXJrZXRwbGFjZXxlbnwwfHx8fDE3NjM3NDMwMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/840mGSxG/fashion-shopping-app-pack-23-2148654434.jpg",
       "imageHint": "ecommerce marketplace"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": "meditation-wellness-app",
       "description": "A person meditating while using a wellness app",
-      "imageUrl": "https://images.unsplash.com/photo-1506126613408-4e652a97b2e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwYXBwfGVufDB8fHx8MTc2Mzc0MzA3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/HTFrb97R/ad7125afac92858b02c8a4980476ab86.webp",
       "imageHint": "meditation app"
     },
     {
@@ -93,13 +93,13 @@
     {
       "id": "team-1",
       "description": "Professional photo of Alex Thompson",
-      "imageUrl": "https://images.unsplash.com/photo-1749755417263-dc2af6f6bc52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyNTA5NTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/WvXWMksQ/ceo.jpg",
       "imageHint": "founder portrait"
     },
     {
       "id": "team-2",
       "description": "Professional photo of Jessica Rodriguez",
-      "imageUrl": "https://images.unsplash.com/photo-1573496357931-2ae54f2985dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGRldmVsb3BlcnxlbnwwfHx8fDE3NjI1Mjk1Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/XxjgNNYz/LeadSA.jpg",
       "imageHint": "woman developer"
     },
     {
@@ -111,7 +111,7 @@
     {
       "id": "team-4",
       "description": "Professional photo of Emily Davis",
-      "imageUrl": "https://images.unsplash.com/photo-1581065178047-8ee15951ede6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjI1NDMzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/NnSxZvKZ/project-Manager.jpg",
       "imageHint": "professional woman"
     },
     {

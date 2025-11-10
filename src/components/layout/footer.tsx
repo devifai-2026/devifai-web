@@ -7,8 +7,8 @@ import { Logo } from "../shared/logo";
 export function Footer() {
   const socialLinks = [
     { icon: Twitter, href: "#", label: "Twitter" },
-    { icon: Linkedin, href: "#", label: "LinkedIn" },
-    { icon: Github, href: "#", label: "GitHub" },
+    { icon: Linkedin, href: "https://www.linkedin.com/company/devifai22/posts/?feedView=all", label: "LinkedIn" },
+    { icon: Github, href: "https://github.com/devifai-2026", label: "GitHub" },
   ];
 
   return (

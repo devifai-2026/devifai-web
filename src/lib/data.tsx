@@ -301,12 +301,12 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
-    name: "Alex Thompson",
+    name: "Nabanita Barman",
     role: "Founder & CEO",
     image: "team-1",
   },
   {
-    name: "Jessica Rodriguez",
+    name: "Sayan Paul",
     role: "Lead Software Engineer",
     image: "team-2",
   },
@@ -316,7 +316,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     image: "team-3",
   },
   {
-    name: "Emily Davis",
+    name: "Bikramjit Roy",
     role: "Project Manager",
     image: "team-4",
   }

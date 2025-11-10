@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Rocket } from "lucide-react";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
+import logo from "../../assets/Header/logo.png"
 
 export function Logo({ className }: { className?: string }) {
   return (
@@ -12,10 +13,15 @@ export function Logo({ className }: { className?: string }) {
         className
       )}
     >
-      <div className="rounded-md bg-primary p-1.5 text-primary-foreground">
-        <Rocket className="h-5 w-5" />
+      <div className="rounded-md  p-1.5 text-primary-foreground">
+        <Image 
+          src={logo} 
+          alt="DevifAI Logo" 
+        
+          className="h-24 w-24 md:h-28 md:w-28 lg:h-32 lg:w-32 object-cover "
+        />
       </div>
-      <span>DevifAI</span>
+      
     </Link>
   );
 }
